@@ -1148,7 +1148,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["camelcase", "npm:5.3.1"],\
             ["find-up", "npm:4.1.0"],\
             ["get-package-type", "npm:0.1.0"],\
-            ["js-yaml", "npm:3.14.1"],\
+            ["js-yaml", "npm:3.14.2"],\
             ["resolve-from", "npm:5.0.0"]\
           ],\
           "linkType": "HARD"\
@@ -2612,7 +2612,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           "packageLocation": "./.yarn/cache/@yarnpkg-parsers-npm-2.6.0-2e7019af9c-4bad9f077c.zip/node_modules/@yarnpkg/parsers/",\
           "packageDependencies": [\
             ["@yarnpkg/parsers", "npm:2.6.0"],\
-            ["js-yaml", "npm:3.14.1"],\
+            ["js-yaml", "npm:3.14.2"],\
             ["tslib", "npm:1.14.1"]\
           ],\
           "linkType": "HARD"\
@@ -4357,7 +4357,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["findup-sync", "npm:5.0.0"],\
             ["ignore", "npm:5.3.1"],\
             ["is-core-module", "npm:2.15.0"],\
-            ["js-yaml", "npm:3.14.1"],\
+            ["js-yaml", "npm:3.14.2"],\
             ["json5", "npm:2.2.3"],\
             ["lodash", "npm:4.17.21"],\
             ["minimatch", "npm:7.4.6"],\
@@ -7977,10 +7977,10 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
         }]\
       ]],\
       ["js-yaml", [\
-        ["npm:3.14.1", {\
-          "packageLocation": "./.yarn/cache/js-yaml-npm-3.14.1-b968c6095e-bef146085f.zip/node_modules/js-yaml/",\
+        ["npm:3.14.2", {\
+          "packageLocation": "./.yarn/cache/js-yaml-npm-3.14.2-debd9d20c3-626fc20773.zip/node_modules/js-yaml/",\
           "packageDependencies": [\
-            ["js-yaml", "npm:3.14.1"],\
+            ["js-yaml", "npm:3.14.2"],\
             ["argparse", "npm:1.0.10"],\
             ["esprima", "npm:4.0.1"]\
           ],\
