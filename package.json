@@ -61,7 +61,7 @@
     "@yarnpkg/sdks": "^2.6.0",
     "concurrently": "^7.3.0",
     "depcheck": "^1.4.3",
-    "esbuild": "^0.14.23",
+    "esbuild": "^0.25.0",
     "esbuild-plugin-alias": "^0.2.1",
     "eslint": "^8.10.0",
     "eslint-config-airbnb-base": "^15.0.0",
