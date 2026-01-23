@@ -1718,7 +1718,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["chalk", "npm:3.0.0"],\
             ["css.escape", "npm:1.5.1"],\
             ["dom-accessibility-api", "npm:0.6.3"],\
-            ["lodash", "npm:4.17.21"],\
+            ["lodash", "npm:4.17.23"],\
             ["redent", "npm:3.0.0"]\
           ],\
           "linkType": "HARD"\
@@ -2536,7 +2536,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["diff", "npm:5.2.0"],\
             ["globby", "npm:11.1.0"],\
             ["got", "npm:11.8.6"],\
-            ["lodash", "npm:4.17.21"],\
+            ["lodash", "npm:4.17.23"],\
             ["micromatch", "npm:4.0.7"],\
             ["p-limit", "npm:2.3.0"],\
             ["semver", "npm:7.6.3"],\
@@ -2654,7 +2654,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["chalk", "npm:3.0.0"],\
             ["clipanion", "virtual:7948fe99019ab0938c87719dbe226cb3cad6ec4589f8d96391dfc950f4b6ca161dae3b0b9be6cbb64356461c859081ac7b8be325dac98aa83dc1003a6ae764e7#npm:3.2.0-rc.4"],\
             ["comment-json", "npm:2.4.2"],\
-            ["lodash", "npm:4.17.21"],\
+            ["lodash", "npm:4.17.23"],\
             ["tslib", "npm:1.14.1"]\
           ],\
           "linkType": "HARD"\
@@ -3888,7 +3888,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["concurrently", "npm:7.6.0"],\
             ["chalk", "npm:4.1.2"],\
             ["date-fns", "npm:2.30.0"],\
-            ["lodash", "npm:4.17.21"],\
+            ["lodash", "npm:4.17.23"],\
             ["rxjs", "npm:7.8.1"],\
             ["shell-quote", "npm:1.8.1"],\
             ["spawn-command", "npm:0.0.2"],\
@@ -4359,7 +4359,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["is-core-module", "npm:2.15.0"],\
             ["js-yaml", "npm:3.14.1"],\
             ["json5", "npm:2.2.3"],\
-            ["lodash", "npm:4.17.21"],\
+            ["lodash", "npm:4.17.23"],\
             ["minimatch", "npm:7.4.6"],\
             ["multimatch", "npm:5.0.0"],\
             ["please-upgrade-node", "npm:3.2.0"],\
@@ -8250,10 +8250,10 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
         }]\
       ]],\
       ["lodash", [\
-        ["npm:4.17.21", {\
-          "packageLocation": "./.yarn/cache/lodash-npm-4.17.21-6382451519-eb835a2e51.zip/node_modules/lodash/",\
+        ["npm:4.17.23", {\
+          "packageLocation": "./.yarn/cache/lodash-npm-4.17.23-50bdb1c01a-7daad39758.zip/node_modules/lodash/",\
           "packageDependencies": [\
-            ["lodash", "npm:4.17.21"]\
+            ["lodash", "npm:4.17.23"]\
           ],\
           "linkType": "HARD"\
         }]\
